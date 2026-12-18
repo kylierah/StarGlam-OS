@@ -2,7 +2,7 @@
 
 A Y2K (2006) Nickelodeon-inspired (*iCarly*, *Victorious*) social simulation and mystery game blending a **2D pink bedroom desktop OS (`StarGlam Buddy`)** with a **3D school hallway**.
 
-## Submission Note
+## Note
 Due to file size and Google Drive storage limitations, the playable build and the fine-tuned local LLM model file (`gemma-3-4b-it.Q4_K_M.gguf`) are not included in this repository. All core C# scripts developed so far are uploaded here so the game's architecture, logic, and composition can be reviewed.
 
 ## Tech Stack
