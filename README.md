@@ -21,5 +21,4 @@ Due to file size and Google Drive storage limitations, the playable build and th
 * **UI & Input Overlap Fix:** Resolved an issue where typing inside the `StarGlam Buddy` chat (`E`, `WASD`) leaked into hallway interactions and avatar movement. Updated `HallwayDialogueUI`, `NPCDialogueTrigger`, and `PlayerMovement` to block input/movement while `StarGlamOS_Canvas` is active or focused.
 * **Local LLM Integration:** Connected on-device chat responses with Y2K slang tone and clue-reactive prompts while evaluating edge cases and response consistency.
 
-## Artistic Statement
-This project grew out of my love for mid-2000s Nickelodeon shows like *iCarly* and *Victorious*. Combining that playful Y2K high school vibe with the modern return to analog nostalgia in the AI era, I built a social simulation game that moves between a private desktop messenger and a 3D school hallway. Aside from the midterm project, this was my first full game development experience—learning 3D logic, colliders, UI behavior, and debugging through trial and error—and I plan to continue refining the systems and expanding the full five-character story.
+
