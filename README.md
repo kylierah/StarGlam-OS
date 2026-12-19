@@ -1,6 +1,6 @@
 # StarGlam-OS
 
-A Y2K (2006)social simulation and mystery game blending a **2D pink bedroom desktop OS (`StarGlam Buddy`)** with a **3D school**.
+A Y2K (2006)social simulation and mystery game blending a **2D pink bedroom desktop OS (`StarGlam Buddy`)** with a **3D school environment**.
 
 ## Note
 Due to file size and Google Drive storage limitations, the playable build and the fine-tuned local LLM model file (`gemma-3-4b-it.Q4_K_M.gguf`) are not included in this repository. All core C# scripts developed so far are uploaded here so the game's architecture, logic, and composition can be reviewed.
