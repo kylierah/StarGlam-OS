@@ -16,7 +16,3 @@ Due to file size and Google Drive storage limitations, the playable build and th
 * **Leo (`@Leo_99`)**: A playful, energetic hallway NPC linked to the camcorder clue.
 * **Evan**: A laid-back skater NPC who keeps a casual attitude even when things feel slightly off.
 * **Maya**: The fifth member of the group who rounds out the social dynamics and overarching mystery (part of the planned story expansion).
-
-## Key Technical Work & Troubleshooting
-* **UI & Input Overlap Fix:** Resolved an issue where typing inside the `StarGlam Buddy` chat (`E`, `WASD`) leaked into hallway interactions and avatar movement. Updated `HallwayDialogueUI`, `NPCDialogueTrigger`, and `PlayerMovement` to block input/movement while `StarGlamOS_Canvas` is active or focused.
-* **Local LLM Integration:** Connected on-device chat responses with Y2K slang tone and clue-reactive prompts while evaluating edge cases and response consistency.
